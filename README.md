@@ -1,4 +1,4 @@
-# 🚗 AR Vehicle Customization App (iOS)
+# AR Vehicle Customization App (iOS)
 
 A native iOS augmented reality showroom and vehicle customization application built with **SwiftUI**, **ARKit**, and **RealityKit**. Users can inspect scale-accurate 3D vehicles in their physical environment, swap exterior and interior color variants in real time, compare specifications side by side, and evaluate ownership budgets.
 
@@ -6,21 +6,21 @@ A native iOS augmented reality showroom and vehicle customization application bu
 
 ---
 
-## ✨ Core Features
+## Core Features
 * **Interactive AR Placement & 3D Inspection:** Place and inspect high-detail `.usdz` vehicles in real-world spaces (`ARViewContainer.swift`, `ARWorkspaceView.swift`, `ViewerModeView.swift`, `ModelObjectView.swift`).
 * **Real-Time Colour & Trim Swapping:** Animated colour swatch selector allowing instant switching across exterior finishes and interior trims (`ColourPickerBar.swift`, `DefenderModels.swift`).
 * **Side-by-Side Comparison & Specs:** Detailed specification breakdowns and multi-vehicle comparison tools (`SpecsView.swift`, `VehicleDetailView.swift`, `CompareView.swift`).
 * **Budget & Automotive Glossary Tools:** Built-in budgeting calculator and interactive terminology guide to assist buyers (`BudgetView.swift`, `GlossaryView.swift`, `ZoomableScrollView.swift`).
 * **Unified Design System:** Consistent typography, styling, and reusable SwiftUI components (`DesignSystem.swift`).
 
-## 🚙 Included 3D Vehicle Lineup
+## Included 3D Vehicle Lineup
 All models were prepared in **Blender**, optimized as Apple-native **`.usdz`** assets, and versioned using **Git LFS**:
 * **Defender** (`ARKit/Defender/`)
 * **NIO ET7** (`ARKit/et7/`)
 * **Xiaomi SU7** (`ARKit/su7/`)
 * **Voyah Free** (`ARKit/voyah free/` — includes multi-variant exterior & interior trims)
 
-## 🛠️ Tech Stack
+## Tech Stack
 * **Language & UI:** Swift, SwiftUI
 * **AR & 3D Rendering:** ARKit, RealityKit
 * **3D Asset Pipeline:** Blender → USDZ
@@ -47,7 +47,7 @@ All models were prepared in **Blender**, optimized as Apple-native **`.usdz`** a
     └── DesignSystem.swift       # Shared UI styling tokens
     ```
 
-## 🚀 Running Locally
+## Running Locally
 Because this project uses **Git LFS** for its 3D `.usdz` models, install Git LFS before cloning:
 
 1. Clone the repository and pull LFS assets:
