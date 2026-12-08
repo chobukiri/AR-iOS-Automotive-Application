@@ -57,6 +57,3 @@ Because this project uses **Git LFS** for its 3D `.usdz` models, install Git LFS
    ```
 2. Open `AR App Test.xcodeproj` in **Xcode** on macOS.
 3. Connect a physical iOS device with ARKit support, select your development team under **Signing & Capabilities**, and press **Run (`Cmd + R`)**.
-
-## 📸 Demo & Previews
-*(Add 2–3 iOS screenshots, screen-recording GIFs, or Blender renders here to showcase the live AR placement and colour-swapping UI.)*
